@@ -19,5 +19,5 @@ theme = 'xmin'
 
 [[menu.main]]
   name = 'CV'
-  url = '/cv/cv-placeholder.pdf'
+  url = '/cv/'
   weight = 3

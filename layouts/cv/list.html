@@ -1,0 +1,12 @@
+{{ partial "header.html" . }}
+
+<main>
+  <h1>{{ .Title | markdownify }}</h1>
+  {{ .Content }}
+  {{ $pdf := .Params.pdf | relURL }}
+  <object data="{{ $pdf }}" type="application/pdf" title="CV PDF" style="display: block; width: 100%; height: 75vh; min-height: 400px;">
+    <p>Your browser cannot display this PDF. <a href="{{ $pdf }}">Open the CV (PDF)</a>.</p>
+  </object>
+</main>
+
+{{ partial "footer.html" . }}
