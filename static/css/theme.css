@@ -1,0 +1,64 @@
+:root {
+  color-scheme: dark;
+  --page-background: #181818;
+  --surface-background: #262626;
+  --text-color: #e8e8e8;
+  --link-color: #83d5e6;
+  --visited-link-color: #d4b8df;
+  --border-color: #707070;
+  background-color: var(--page-background);
+  color: var(--text-color);
+}
+
+body {
+  background-color: var(--page-background);
+  color: var(--text-color);
+}
+
+a {
+  color: var(--link-color);
+}
+
+a:visited {
+  color: var(--visited-link-color);
+}
+
+.header-social a,
+.menu a,
+.header-social a:visited,
+.menu a:visited {
+  color: inherit;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+hr {
+  color: var(--border-color);
+}
+
+.article-meta,
+code,
+blockquote,
+thead,
+tfoot,
+tr:nth-child(even),
+.about .profile-photo {
+  background-color: var(--surface-background);
+}
+
+pre {
+  border-color: var(--border-color);
+  box-shadow: none;
+}
+
+pre code {
+  background: none;
+}
+
+blockquote,
+table,
+table thead th {
+  border-color: var(--border-color);
+}
