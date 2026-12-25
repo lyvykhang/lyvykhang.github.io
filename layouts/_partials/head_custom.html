@@ -1,1 +1,4 @@
 <link rel="stylesheet" href="{{ "css/header.css" | relURL }}" />
+{{ if .IsHome }}
+<link rel="stylesheet" href="{{ "css/about.css" | relURL }}" />
+{{ end }}
